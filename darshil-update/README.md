@@ -1,0 +1,40 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f5d4,50:9b5de5,100:f15bb5&height=200&section=header&text=Darshil%20Agarwal&fontSize=52&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=CSE%20%40%20VIT%20Chennai%20'27&descSize=18&descAlignY=58" width="100%" alt="header"/>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00F5D4&center=true&vCenter=true&width=620&lines=Software+Engineer;Full-Stack+Developer;LLMs+%E2%80%A2+RAG+%E2%80%A2+Multi-Agent+Systems;From+idea+to+production." alt="typing"/>
+</p>
+
+<p align="center">
+  <a href="https://linkedin.com/in/darshil-agarwal-3b7999351"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://leetcode.com/u/Darshil_2005/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
+  <a href="mailto:darshilagarwal2005@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+</p>
+
+<p align="center"><img src="assets/whoami.svg" width="100%" alt="Darshil Agarwal – Software Engineer, Full-Stack & AI. B.Tech CSE at VIT Chennai (2027); ex-intern at Siemens Ltd. and Aiman Healthcare; full-stack, REST APIs, AWS serverless; exploring LLMs, RAG and multi-agent systems."/></p>
+
+### 💼 Experience
+
+<p align="center"><img src="assets/experience.svg" width="100%" alt="Siemens Ltd. – Software Engineering Intern (Jun–Aug 2026); Aiman Healthcare – SDE Intern, Full-Stack (Oct 2025–Mar 2026)"/></p>
+
+### 🚀 Featured Projects
+
+<p align="center"><img src="assets/projects_ide.svg" width="100%" alt="Projects: Last-Mile Delivery Tracker (React, Node.js, Express, PostgreSQL); VAAHAN vehicle rental (React, Flask, AWS); AIRB AI startup evaluator (Python, FastAPI, Next.js, LLMs)"/></p>
+
+### 🛠️ Tech Stack
+
+<p align="center"><img src="assets/stack_orbit.svg" width="100%" alt="Tech stack: Python, Java, C++, C, JavaScript, SQL; React, Next.js, Node.js, Express, FastAPI, Flask; PostgreSQL, MySQL, MongoDB, DynamoDB, Redis, Supabase; AWS, Docker, Linux, Vercel; PyTorch, Scikit-learn, XGBoost, LLM APIs, RAG"/></p>
+
+### 🏆 Certifications
+
+<p align="center"><img src="assets/certifications.svg" width="100%" alt="Building Intelligent Troubleshooting Agents (Microsoft); Microsoft Azure for AI and Machine Learning"/></p>
+
+### 🐍 Contribution Snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Darshil-Ag/Darshil-Ag/output/github-snake-dark.svg"/>
+    <img src="https://raw.githubusercontent.com/Darshil-Ag/Darshil-Ag/output/github-snake.svg" alt="contribution snake"/>
+  </picture>
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f15bb5,50:9b5de5,100:00f5d4&height=120&section=footer&text=Building.%20Learning.%20Shipping.&fontSize=20&fontColor=ffffff&fontAlignY=70" width="100%" alt="footer"/>
