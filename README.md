@@ -1,79 +1,72 @@
-<h1 align="center">Hi <img alt="handwavegif" src="https://user-images.githubusercontent.com/39513876/112366216-8cfe7400-8cfe-11eb-8116-7d3dbae20e97.gif" width='40' align="left"/> , I'm Darshil Agarwal !</h1>
+<h1 align="center">Hi, I'm Darshil Agarwal 👋</h1>
 
-<h3 align="center"><u>Software Developer | AI Enthusiast | Full-Stack Developer 👨‍💻</u></h3>
+<p align="center">
+  <b>Software Engineer · Full-Stack Developer · AI/ML</b><br/>
+  CSE @ VIT Chennai '27 · Building scalable systems and intelligent applications, from idea to production.
+</p>
 
-<img align="right" alt="Coding" width="400" src="https://media.tenor.com/GfSX-u7VGM4AAAAC/coding.gif">
+<p align="center">
+  <a href="https://linkedin.com/in/darshil-agarwal-3b7999351"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://leetcode.com/u/Darshil_2005/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
+  <a href="mailto:darshilagarwal2005@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+</p>
 
+---
 
-![version :30.05.2026](https://img.shields.io/badge/version-30.05.2026-informational) &nbsp;
-![build: passing](https://img.shields.io/badge/build-passing-success)
-### 👨‍💻 &nbsp;About Me
+### 👨‍💻 About Me
 
-💡 &nbsp;I'm a Computer Science student passionate about building impactful software and solving real-world problems. \
-🚀 &nbsp;Experienced in Full-Stack Development, Machine Learning, Artificial Intelligence, and System Design. \
-🏥 &nbsp;Built healthcare management systems, AI-powered risk prediction models, and scalable web applications. \
-📊 &nbsp;Interested in Artificial Intelligence, Machine Learning, Data Science, and Product Development. \
-🌱 &nbsp;Currently learning Data Structures & Algorithms, Advanced AI Systems, and Cloud Technologies. \
-🏆 &nbsp;Interned in software roles, working on healthcare, e-commerce, and AI-driven projects. \
-🤝 &nbsp;Open to collaborations, internships, hackathons, and innovative projects. \
-📫 &nbsp;Reach me at [darshilagarwal2005@gmail.com](mailto:darshilagarwal2005@gmail.com). I'll try to respond as soon as possible! \
-💼 &nbsp;Connect with me on [LinkedIn](https://www.linkedin.com/in/darshil-agarwal-3b7999351) for more details about my work and experience. \
-💻 &nbsp;Check out my [LeetCode](https://leetcode.com/u/Darshil_2005/) profile for coding practice and problem-solving.
+- 🎓 B.Tech Computer Science & Engineering at **VIT Chennai** (2027)
+- 💼 Industry experience at **Siemens Ltd.** and **Aiman Healthcare**
+- 🛠️ I build full-stack applications, REST APIs, backend systems and AWS serverless solutions
+- 🤖 Currently exploring LLMs, RAG architectures and multi-agent AI systems
+- 🌱 Interested in software engineering, system design, AI and product development
+- 🤝 Open to internships, collaborations and hackathons
 
+---
 
-### 🛠 &nbsp;Tech Stack
+### 💼 Experience
 
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![Visual Studio Code](https://img.shields.io/badge/VS%20Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST_APIs-FF6C37?style=for-the-badge)
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![TCP/IP](https://img.shields.io/badge/TCP%2FIP_Networking-0E76A8?style=for-the-badge)
-![Socket.io](https://img.shields.io/badge/Socket_Programming-black?style=for-the-badge&logo=socket.io&badgeColor=010101)
-![MongoDB Atlas](https://img.shields.io/badge/MongoDB_Atlas-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white)
-![DSA](https://img.shields.io/badge/Data_Structures_%26_Algorithms-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)
-![OOP](https://img.shields.io/badge/Object_Oriented_Programming-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![DBMS](https://img.shields.io/badge/Database_Management_Systems-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Computer Networks](https://img.shields.io/badge/Computer_Networks-049FD9?style=for-the-badge&logo=cisco&logoColor=white)
-![Operating Systems](https://img.shields.io/badge/Operating_Systems-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Software Engineering](https://img.shields.io/badge/Software_Engineering-007ACC?style=for-the-badge&logo=visualstudio&logoColor=white)
-![Full Stack Development](https://img.shields.io/badge/Full_Stack_Development-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![AI & Automation](https://img.shields.io/badge/AI_%26_Automation-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-A855F7?style=for-the-badge&logo=openai&logoColor=white)
-![Blockchain Basics](https://img.shields.io/badge/Blockchain_Basics-F7931A?style=for-the-badge&logo=bitcoin&logoColor=white)
+**Siemens Ltd.** · Software Engineering Intern · *Jun 2026 – Aug 2026 · Gurugram*
+- Evaluated Siemens Industrial Edge and Industrial IoT solutions for edge-based industrial AI inference
+- Mapped MLOps processes across 7 lifecycle stages: packaging, deployment, monitoring, versioning and maintenance
 
+**Aiman Healthcare** · SDE Intern (Full-Stack) · *Oct 2025 – Mar 2026 · Gurugram*
+- Owned end-to-end development of a healthcare platform: 22 pages and 4 REST API modules (React, Node.js, PostgreSQL/Supabase)
+- Reached Lighthouse scores of **97** Performance · **93** Accessibility · **100** Best Practices · **100** SEO via lazy loading and image optimisation
 
-### ⚡ &nbsp;Fun Fact
+---
 
-I enjoy turning ideas into real products and exploring how AI can solve practical problems.
+### 🚀 Featured Projects
 
+| Project | What it does | Stack |
+|---|---|---|
+| **Last-Mile Delivery Tracker** | 3-role delivery platform with 33 REST endpoints across 6 modules, JWT + RBAC, 11-table schema, Haversine agent matching, 8-state order lifecycle with trigger-enforced audit log | React · Node.js · Express · PostgreSQL |
+| **VAAHAN – Vehicle Rental** | Serverless rental app on 8 AWS services; DynamoDB conditional writes prevent double bookings under concurrent requests | React · Flask · AWS Lambda · DynamoDB · Cognito |
+| **AIRB – AI Startup Evaluator** | 5 specialised LLM agents (Finance, Legal, Market, Ops, Tech) with RAG retrieval, decision fusion, red-team risk analysis and human-in-the-loop review | Python · FastAPI · Next.js · LLMs |
 
-### 📫 &nbsp; How to reach me:
+---
 
-
+### 🛠️ Tech Stack
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/darshil-agarwal-3b7999351"><img title="Follow on LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a> &nbsp;
-  <a href="mailto:darshilagarwal2005@gmail.com"><img title="Email" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a> &nbsp;
-  <a href="https://leetcode.com/u/Darshil_2005/"><img title="LeetCode" src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a> &nbsp;
-<br>
+  <img src="https://skillicons.dev/icons?i=python,java,cpp,c,js,react,nextjs,html,css,tailwind,vite,nodejs,express,fastapi,flask&perline=15" alt="Languages and frameworks"/><br/>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,supabase,aws,docker,linux,git,github,vercel,pytorch,sklearn&perline=15" alt="Databases, cloud and ML"/>
+</p>
 
+**Languages:** Python · Java · C++ · C · JavaScript · SQL<br/>
+**Backend:** Node.js · Express · FastAPI · Flask · REST APIs · WebSockets · JWT<br/>
+**Data:** PostgreSQL · MySQL · MongoDB · DynamoDB · Redis · Supabase<br/>
+**Cloud & DevOps:** AWS (Lambda, API Gateway, Cognito, S3) · Docker · Linux · CI/CD · Vercel<br/>
+**AI/ML:** PyTorch · Scikit-learn · XGBoost · LLM APIs · RAG · Multi-Agent Systems<br/>
+**CS Fundamentals:** DSA · OOP · DBMS · Operating Systems · Computer Networks · System Design
 
+---
 
+### 🏆 Certifications
+
+- **Building Intelligent Troubleshooting Agents** · Microsoft
+- **Microsoft Azure for AI and Machine Learning**
+
+---
+
+<p align="center"><i>Building. Learning. Shipping.</i></p>
