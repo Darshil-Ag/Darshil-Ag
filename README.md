@@ -10,17 +10,7 @@
   <a href="mailto:darshilagarwal2005@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
-### 👨‍💻 About Me
-
-<img src="assets/hero.svg" align="right" width="400" alt="animated neural network"/>
-
-- 🎓 B.Tech Computer Science & Engineering at **VIT Chennai** (2027)
-- 💼 Industry experience at **Siemens Ltd.** and **Aiman Healthcare**
-- 🛠️ I build full-stack applications, REST APIs, backend systems and AWS serverless solutions
-- 🤖 Currently exploring LLMs, RAG architectures and multi-agent AI systems
-- 🤝 Open to internships, collaborations and hackathons
-
-<br clear="right"/>
+<p align="center"><img src="assets/whoami.svg" width="100%" alt="Darshil Agarwal – Software Engineer, Full-Stack & AI. B.Tech CSE at VIT Chennai (2027); ex-intern at Siemens Ltd. and Aiman Healthcare; full-stack, REST APIs, AWS serverless; exploring LLMs, RAG and multi-agent systems."/></p>
 
 ### 💼 Experience
 
