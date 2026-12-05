@@ -18,31 +18,11 @@
 
 ### 🚀 Featured Projects
 
-| Project | What it does | Stack |
-|---|---|---|
-| **Last-Mile Delivery Tracker** | 3-role delivery platform with 33 REST endpoints across 6 modules, JWT + RBAC, 11-table schema, Haversine agent matching, 8-state order lifecycle with trigger-enforced audit log | React · Node.js · Express · PostgreSQL |
-| **VAAHAN – Vehicle Rental** | Serverless rental app on 8 AWS services; DynamoDB conditional writes prevent double bookings under concurrent requests | React · Flask · AWS Lambda · DynamoDB · Cognito |
-| **AIRB – AI Startup Evaluator** | 5 specialised LLM agents (Finance, Legal, Market, Ops, Tech) with RAG retrieval, decision fusion, red-team risk analysis and human-in-the-loop review | Python · FastAPI · Next.js · LLMs |
+<p align="center"><img src="assets/projects_ide.svg" width="100%" alt="Projects: Last-Mile Delivery Tracker, VAAHAN vehicle rental, AIRB AI startup evaluator"/></p>
 
 ### 🛠️ Tech Stack
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,cpp,c,js,react,nextjs,html,css,tailwind,vite,nodejs,express,fastapi,flask&perline=15" alt="Languages and frameworks"/><br/>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,supabase,aws,docker,linux,git,github,vercel,pytorch,sklearn&perline=13" alt="Databases, cloud and ML"/>
-</p>
-
-<details>
-<summary><b>Full list</b></summary>
-<br/>
-
-**Languages:** Python · Java · C++ · C · JavaScript · SQL<br/>
-**Backend:** Node.js · Express · FastAPI · Flask · REST APIs · WebSockets · JWT<br/>
-**Data:** PostgreSQL · MySQL · MongoDB · DynamoDB · Redis · Supabase<br/>
-**Cloud & DevOps:** AWS (Lambda, API Gateway, Cognito, S3) · Docker · Linux · CI/CD · Vercel<br/>
-**AI/ML:** PyTorch · Scikit-learn · XGBoost · LLM APIs · RAG · Multi-Agent Systems<br/>
-**CS Fundamentals:** DSA · OOP · DBMS · Operating Systems · Computer Networks · System Design
-
-</details>
+<p align="center"><img src="assets/stack_orbit.svg" width="100%" alt="Tech stack: Python, Java, C++, C, JavaScript, React, Next.js, Node.js, Express, FastAPI, Flask, PostgreSQL, MongoDB, Redis, AWS, Docker, PyTorch and more"/></p>
 
 ### 🏆 Certifications
 
